@@ -10,3 +10,4 @@ Baekjoon 문제를 푸는 공간입니다.
 |20261201     | 백조의 호수(P5)     |[백조의 호수 바로가기](https://acmicpc.net/problem/3197) |
 |20261204     | 카드 합체 놀이(S2)     |[카드 합체 놀이 바로가기](https://acmicpc.net/problem/15903) |
 |20261204     | 선 긋기(G5)     |[선 긋기 바로가기](https://acmicpc.net/problem/2170) |
+|20261207     | Gaaaaaaaaaarden(G1)     |[Gaaaaaaaaaarden 바로가기](https://acmicpc.net/problem/18809) |
