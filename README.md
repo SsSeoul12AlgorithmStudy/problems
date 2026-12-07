@@ -40,6 +40,14 @@ SSAFY 16기 서울 12반 알고리즘 스터디
         <strong>장익환</strong>
       </a>
     </td>
+    
+    <td align="center">
+      <a href="https://github.com/Stamp-Ho">
+        <img src="https://github.com/Stamp-Ho.png" width="80" />
+        <br />
+        <strong>정인호</strong>
+      </a>
+    </td>
   </tr>
 </table>
 
