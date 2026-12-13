@@ -13,3 +13,4 @@ Baekjoon 문제를 푸는 공간입니다.
 | 20261207 | Gaaaaaaaaaarden(G1) | [Gaaaaaaaaaarden 바로가기](https://acmicpc.net/problem/18809) |
 | 20261209 | 구슬 찾기(G4)       | [구슬 찾기 바로가기](https://acmicpc.net/problem/2617)        |
 | 20261211 | 문제집(G2)       | [문제집 바로가기](https://acmicpc.net/problem/1766)        |
+| 20261214 | 공유기 설치       | [문제집 바로가기](https://acmicpc.net/problem/2110)        |
